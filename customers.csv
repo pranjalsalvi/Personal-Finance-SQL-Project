@@ -1,0 +1,201 @@
+user_id,age,gender,education_level,employment_status,job_title,region
+U00001,56,Female,High School,Self-employed,Salesperson,Other
+U00002,19,Female,PhD,Employed,Salesperson,North America
+U00003,20,Female,Master,Employed,Teacher,Africa
+U00004,25,Male,PhD,Employed,Manager,Europe
+U00005,53,Female,PhD,Employed,Student,Africa
+U00006,62,Male,Master,Employed,Student,North America
+U00007,22,Female,Master,Student,Accountant,Asia
+U00008,18,Female,Bachelor,Employed,Accountant,Africa
+U00009,49,Female,High School,Self-employed,Doctor,Africa
+U00010,61,Male,Master,Employed,Student,Asia
+U00011,26,Female,Master,Employed,Manager,Other
+U00012,66,Other,Bachelor,Student,Unemployed,Other
+U00013,61,Male,Bachelor,Employed,Student,Asia
+U00014,65,Female,High School,Employed,Driver,North America
+U00015,57,Male,PhD,Employed,Accountant,North America
+U00016,65,Other,Bachelor,Unemployed,Student,Africa
+U00017,41,Male,Master,Unemployed,Engineer,Other
+U00018,58,Male,High School,Employed,Doctor,Africa
+U00019,68,Female,Bachelor,Employed,Unemployed,North America
+U00020,22,Male,Bachelor,Employed,Engineer,Other
+U00021,23,Male,High School,Student,Engineer,Europe
+U00022,49,Female,Bachelor,Employed,Teacher,Other
+U00023,24,Female,Master,Self-employed,Driver,North America
+U00024,69,Male,Bachelor,Employed,Salesperson,Asia
+U00025,57,Female,Other,Employed,Driver,Europe
+U00026,18,Male,Bachelor,Employed,Accountant,Other
+U00027,39,Female,High School,Employed,Driver,Other
+U00028,40,Male,PhD,Unemployed,Doctor,Other
+U00029,21,Female,PhD,Student,Doctor,Asia
+U00030,18,Other,PhD,Employed,Teacher,Europe
+U00031,67,Female,Master,Self-employed,Salesperson,Africa
+U00032,35,Male,Bachelor,Unemployed,Salesperson,North America
+U00033,37,Female,Bachelor,Unemployed,Engineer,Other
+U00034,22,Male,Bachelor,Self-employed,Doctor,Asia
+U00035,40,Female,Master,Student,Accountant,North America
+U00036,67,Female,High School,Employed,Unemployed,Africa
+U00037,23,Female,Bachelor,Employed,Student,North America
+U00038,20,Female,Other,Employed,Engineer,Africa
+U00039,62,Other,High School,Unemployed,Unemployed,North America
+U00040,28,Male,Other,Unemployed,Manager,Africa
+U00041,44,Female,Bachelor,Employed,Doctor,Other
+U00042,64,Female,High School,Unemployed,Salesperson,North America
+U00043,28,Female,Bachelor,Student,Engineer,Other
+U00044,54,Female,Bachelor,Employed,Accountant,North America
+U00045,66,Female,High School,Employed,Student,Africa
+U00046,22,Male,Master,Employed,Student,Africa
+U00047,51,Male,Bachelor,Employed,Driver,North America
+U00048,27,Female,High School,Employed,Unemployed,North America
+U00049,40,Male,High School,Employed,Manager,Europe
+U00050,68,Male,High School,Employed,Unemployed,Europe
+U00051,66,Female,Master,Employed,Accountant,Africa
+U00052,32,Female,PhD,Employed,Student,Africa
+U00053,62,Female,Bachelor,Employed,Accountant,Africa
+U00054,27,Female,Bachelor,Employed,Unemployed,Other
+U00055,23,Female,Master,Employed,Unemployed,Other
+U00056,53,Other,Master,Employed,Doctor,Europe
+U00057,32,Female,Bachelor,Unemployed,Salesperson,Africa
+U00058,30,Female,High School,Employed,Salesperson,Asia
+U00059,47,Male,Master,Self-employed,Teacher,Africa
+U00060,47,Female,High School,Employed,Doctor,Asia
+U00061,55,Female,Bachelor,Employed,Engineer,Asia
+U00062,24,Female,Master,Employed,Engineer,North America
+U00063,50,Female,Master,Employed,Doctor,Africa
+U00064,62,Male,Bachelor,Self-employed,Salesperson,Asia
+U00065,68,Female,Master,Employed,Doctor,Africa
+U00066,53,Female,Master,Employed,Engineer,North America
+U00067,39,Female,High School,Employed,Doctor,North America
+U00068,43,Female,Bachelor,Employed,Teacher,Other
+U00069,41,Male,Master,Employed,Teacher,Other
+U00070,57,Female,Bachelor,Employed,Student,Europe
+U00071,19,Female,Bachelor,Employed,Driver,Africa
+U00072,49,Female,Master,Employed,Student,North America
+U00073,64,Female,Master,Employed,Manager,Africa
+U00074,54,Male,Bachelor,Employed,Teacher,Europe
+U00075,18,Female,Bachelor,Employed,Teacher,Other
+U00076,61,Male,Other,Self-employed,Engineer,North America
+U00077,67,Male,Bachelor,Employed,Accountant,Europe
+U00078,40,Female,Master,Employed,Doctor,Africa
+U00079,40,Male,High School,Employed,Unemployed,Europe
+U00080,38,Male,Bachelor,Employed,Unemployed,Other
+U00081,28,Male,Bachelor,Self-employed,Student,Asia
+U00082,69,Male,Bachelor,Employed,Teacher,North America
+U00083,56,Male,High School,Employed,Driver,Europe
+U00084,66,Male,Bachelor,Unemployed,Manager,North America
+U00085,35,Female,Bachelor,Student,Student,Africa
+U00086,56,Male,Bachelor,Self-employed,Manager,North America
+U00087,21,Female,Bachelor,Self-employed,Teacher,Africa
+U00088,64,Male,High School,Employed,Doctor,North America
+U00089,65,Male,Other,Employed,Engineer,Asia
+U00090,30,Other,Master,Employed,Manager,Europe
+U00091,60,Male,Bachelor,Employed,Driver,Europe
+U00092,66,Male,Bachelor,Self-employed,Engineer,Europe
+U00093,28,Female,Bachelor,Employed,Accountant,Europe
+U00094,35,Male,Bachelor,Self-employed,Salesperson,Other
+U00095,68,Female,Bachelor,Self-employed,Engineer,Other
+U00096,42,Female,High School,Self-employed,Student,Europe
+U00097,27,Female,Bachelor,Student,Teacher,Europe
+U00098,41,Female,High School,Employed,Student,Africa
+U00099,49,Female,PhD,Employed,Unemployed,Other
+U00100,29,Female,High School,Self-employed,Student,Europe
+U00101,46,Female,High School,Unemployed,Student,Africa
+U00102,46,Female,Bachelor,Self-employed,Unemployed,Europe
+U00103,32,Male,Bachelor,Employed,Accountant,Other
+U00104,61,Male,PhD,Self-employed,Accountant,North America
+U00105,39,Female,Bachelor,Self-employed,Engineer,North America
+U00106,25,Female,Master,Employed,Accountant,Africa
+U00107,50,Female,High School,Employed,Teacher,Europe
+U00108,32,Male,High School,Employed,Driver,North America
+U00109,67,Female,PhD,Self-employed,Doctor,Europe
+U00110,20,Male,High School,Employed,Teacher,Other
+U00111,25,Female,Bachelor,Employed,Teacher,Other
+U00112,32,Male,Bachelor,Unemployed,Manager,Europe
+U00113,51,Female,Master,Student,Unemployed,Africa
+U00114,65,Female,Master,Employed,Teacher,Africa
+U00115,64,Female,Bachelor,Self-employed,Student,Africa
+U00116,53,Other,Bachelor,Employed,Driver,North America
+U00117,22,Male,Master,Self-employed,Unemployed,Africa
+U00118,37,Male,High School,Employed,Doctor,Africa
+U00119,59,Male,Bachelor,Self-employed,Teacher,Other
+U00120,69,Female,Bachelor,Self-employed,Teacher,Europe
+U00121,60,Female,Bachelor,Self-employed,Manager,Asia
+U00122,48,Female,Bachelor,Self-employed,Teacher,Other
+U00123,26,Male,Bachelor,Employed,Teacher,Asia
+U00124,62,Female,High School,Employed,Accountant,Other
+U00125,36,Male,Bachelor,Employed,Engineer,Other
+U00126,43,Female,Master,Student,Accountant,Africa
+U00127,32,Male,Bachelor,Self-employed,Salesperson,Africa
+U00128,63,Male,Master,Employed,Doctor,North America
+U00129,47,Male,Master,Employed,Student,Africa
+U00130,62,Female,Other,Self-employed,Unemployed,Europe
+U00131,59,Female,Bachelor,Employed,Salesperson,Europe
+U00132,22,Male,Master,Unemployed,Student,North America
+U00133,42,Other,High School,Self-employed,Driver,Other
+U00134,63,Male,Master,Employed,Accountant,Asia
+U00135,49,Female,Master,Self-employed,Unemployed,Africa
+U00136,53,Other,Master,Self-employed,Student,North America
+U00137,33,Female,Master,Student,Student,Other
+U00138,37,Female,High School,Self-employed,Engineer,Other
+U00139,19,Female,Bachelor,Employed,Doctor,Africa
+U00140,54,Male,Bachelor,Employed,Unemployed,Asia
+U00141,33,Male,Master,Employed,Driver,Europe
+U00142,42,Male,Bachelor,Self-employed,Engineer,Europe
+U00143,25,Male,Bachelor,Employed,Doctor,Asia
+U00144,48,Male,Master,Employed,Teacher,North America
+U00145,40,Male,High School,Employed,Driver,Africa
+U00146,55,Male,High School,Unemployed,Driver,Europe
+U00147,44,Male,Master,Employed,Student,North America
+U00148,52,Male,Master,Employed,Student,North America
+U00149,46,Male,Bachelor,Self-employed,Engineer,Other
+U00150,45,Female,Master,Unemployed,Manager,Asia
+U00151,22,Female,Bachelor,Self-employed,Manager,Africa
+U00152,28,Other,PhD,Self-employed,Driver,Europe
+U00153,55,Male,Bachelor,Unemployed,Manager,Europe
+U00154,27,Female,Bachelor,Student,Unemployed,Africa
+U00155,51,Male,Bachelor,Student,Student,North America
+U00156,38,Male,Master,Unemployed,Engineer,Africa
+U00157,49,Male,Bachelor,Student,Unemployed,Other
+U00158,39,Female,Bachelor,Employed,Unemployed,North America
+U00159,54,Male,Bachelor,Employed,Engineer,North America
+U00160,27,Female,Master,Self-employed,Teacher,Europe
+U00161,29,Female,Bachelor,Student,Accountant,Other
+U00162,21,Female,Master,Employed,Salesperson,North America
+U00163,24,Female,Master,Employed,Student,Africa
+U00164,36,Female,High School,Employed,Unemployed,North America
+U00165,50,Male,Bachelor,Employed,Accountant,Africa
+U00166,28,Female,Other,Employed,Doctor,Asia
+U00167,63,Male,Bachelor,Employed,Doctor,Africa
+U00168,23,Male,Bachelor,Employed,Accountant,Africa
+U00169,59,Male,Bachelor,Employed,Manager,Asia
+U00170,38,Female,Bachelor,Employed,Teacher,Other
+U00171,38,Male,Master,Employed,Manager,North America
+U00172,34,Other,Bachelor,Employed,Accountant,Europe
+U00173,18,Male,High School,Self-employed,Accountant,Africa
+U00174,27,Other,Master,Employed,Student,Other
+U00175,32,Female,Master,Employed,Accountant,Africa
+U00176,40,Female,Bachelor,Self-employed,Driver,North America
+U00177,64,Male,Master,Employed,Doctor,North America
+U00178,45,Male,High School,Unemployed,Salesperson,Other
+U00179,38,Female,Bachelor,Student,Student,Other
+U00180,52,Male,Master,Unemployed,Teacher,Africa
+U00181,61,Male,Bachelor,Unemployed,Salesperson,Africa
+U00182,33,Male,Bachelor,Employed,Student,Asia
+U00183,21,Female,Bachelor,Employed,Salesperson,Europe
+U00184,68,Female,Master,Employed,Teacher,Asia
+U00185,47,Female,Bachelor,Employed,Manager,North America
+U00186,36,Female,High School,Self-employed,Doctor,North America
+U00187,21,Male,Master,Unemployed,Unemployed,Europe
+U00188,38,Female,High School,Unemployed,Driver,Asia
+U00189,34,Male,Other,Employed,Student,Africa
+U00190,46,Male,PhD,Employed,Accountant,Africa
+U00191,39,Female,Other,Employed,Manager,Africa
+U00192,59,Other,Bachelor,Employed,Manager,North America
+U00193,25,Male,High School,Employed,Salesperson,North America
+U00194,56,Female,Master,Student,Engineer,Africa
+U00195,65,Male,Master,Student,Salesperson,Africa
+U00196,66,Male,High School,Employed,Student,Europe
+U00197,68,Female,Master,Unemployed,Doctor,North America
+U00198,58,Male,Bachelor,Employed,Salesperson,Asia
+U00199,35,Male,High School,Employed,Unemployed,Asia
+U00200,65,Male,Bachelor,Employed,Engineer,Asia
